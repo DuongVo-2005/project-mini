@@ -1,0 +1,276 @@
+.header{
+    background:#E8E8E8;
+    padding:0 40px;
+    box-shadow: 0 1px 3px 0 rgba(0,0,0,0,1);
+}
+.header .inner-wrap{
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+}
+.header .inner-logo img{
+    height:50px;
+    width:auto;
+}
+.header .inner-logo a{
+    display: flex;
+    align-items: center;
+}
+.header .inner-logo span{
+    font-size:20px;
+    font-weight: 600;
+    color:var(--color-text);
+    margin-left:10px;
+}
+.header .inner-menu ul{
+    list-style: none;
+    margin:0;
+    padding:0;
+    display:flex;
+}
+.header .inner-menu ul li a{
+    display: inline-block;
+    padding:35px 20px;
+    color:var(--color-text);
+    font-size:16px;
+}
+.header .inner-menu ul li a:hover{
+    background:var(--color-bg-two);
+}
+.header .inner-social ul{
+    margin: 0;
+    padding:0;
+    display: flex;
+    list-style: none;
+}
+.header .inner-social ul li a{
+    display:inline-block;
+    text-align: center;
+    justify-content: center;
+    width:40px;
+    height:40px;
+    border-radius: 5px;
+    background: #fff;
+    line-height: 40px;
+    font-size:18px;
+    color:var(--color-text);
+}
+.header .inner-social ul li{
+    margin-left:20px;
+}
+/* end header */
+.section-one {
+    position: relative;
+    background: url(../images/project-mini-2);
+    padding: 150px 0;
+    border-radius: 5px;
+    color:var(--color-text);
+}
+
+.section-one::before {
+    position: absolute;
+    top: 0;
+    left: 0;
+    content: "";
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.2); 
+    z-index: -1;
+    border-radius: 5px;
+}
+
+
+.section-one .inner-wrap {
+    position: relative;
+    color:var(--color-text);
+    text-align: center;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.4);
+}
+
+
+.section-one .inner-wrap .inner-sub-title {
+    color: #fff;
+    font-size: 20px;
+}
+.section-one .inner-wrap .inner-title{
+    color:#fff;
+    font-size:32px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+.section-one .inner-wrap .inner-desc{
+    color:#fff;
+    margin-bottom: 30px;
+}
+.section-one .inner-wrap .inner-button .button {
+    border:1px solid #fff;
+    background: var(--color-bg-two);
+    color:var(--color-text);
+    padding:10px 30px;
+    display: inline-block;
+    border-radius:5px;
+}
+.section-one .inner-wrap .inner-button .button-one{
+    background:var(--color-two);
+    border:1px solid #fff;
+    border-color:var(--color-two);
+    margin-right:20px;
+}
+.section-one .inner-wrap .button-one:hover{
+    background: #fff;
+    color:var(--color-text);
+}
+.section-one .inner-wrap .button-two-outline:hover{
+    background: rgba(0, 0, 0, 0.5);
+    color:#fff;
+}
+.section-two{
+    padding:80px 0 50px;
+    background: #EFEFEF;
+}
+.section-two .inner-wrap{
+    display: flex;
+    align-items: center;
+}
+.section-two .inner-wrap .inner-images{
+    width:40%;
+    margin-right:5%;
+}
+.section-two .inner-wrap img{
+    width:100%;
+    height:auto;
+    border-radius:8px;
+    transition: all 0.3s ease 0.1s;
+}
+.section-two .inner-wrap img:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+.section-two .inner-content{
+    flex:1;
+}
+.section-two  .inner-content .inner-title {
+    font-size:60px;
+    margin-top:0;
+    margin-bottom:20px;
+}
+.section-two .inner-content .inner-sub-title{
+    font-size:20px;
+    color:var(--color-text);
+    margin-bottom:20px;
+}
+.section-two .inner-content .inner-list{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.section-two .inner-content .inner-list .inner-item{
+    display:flex;
+    background: #fff;
+    height: 150px;
+    border-radius:5px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column-reverse;
+    cursor: pointer;
+    transition: all 0.3s ease 0.1s;
+    width: calc(33.33% - 20px);
+    margin-bottom:20px;
+}
+.section-two .inner-content .inner-list .inner-item i{
+    color:var(--color-one);
+    font-size:50px;
+    font-weight: 600;
+    margin-bottom:10px;
+
+}
+
+.section-two .inner-content .inner-list .inner-item span {
+    font-size: 23px;
+    font-weight: 600;
+    color: #222;
+}
+.section-two .inner-content .inner-list .inner-item:hover{
+     background: #ffeaea;    
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+.section-two .inner-content  .inner-desc{
+    color: var(--color-text);
+    font-size:16px;
+    font-weight:600;
+}
+.section-two .inner-content .inner-desc .button{
+    background: var(--color-two);
+     width: 160px;
+    height: 47px;
+    border: 1px solid #fff;
+    color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius:6px;
+    transition: all 0.3s ease 0.1s;
+}
+.section-two .inner-content .inner-desc .button:hover{
+transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    background: #fff;
+}
+.section-three{
+    background: #EFEFEF;
+    padding:60px 0;
+}
+.section-three .inner-wrap{
+    background: #fff;
+    border-radius:8px;
+    max-width:1100px;
+    height: auto;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    padding: 0 30px;
+    border-radius:12px;
+    position: relative;
+     overflow: visible; /*dung de tran ra */
+      
+}
+.section-three .inner-wrap .inner-box{
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    gap:40px;
+    position: relative;
+}
+.section-three .inner-content{
+    flex:1;
+    z-index: 2;
+}
+
+
+.section-three .inner-wrap .inner-box .inner-content .inner-sub-title{
+    color:var(--color-text);
+    font-size:20px;
+    margin-bottom:20px;
+}
+.section-three .inner-box .inner-content .inner-title{
+    font-size:60px;
+}
+
+.section-three .inner-wrap .inner-box .inner-images {
+  flex: 1;
+  display: flex;
+  align-items: flex-end; /* cho ảnh bám đáy box */
+
+}
+
+.section-three .inner-wrap .inner-box .inner-images img {
+  width: 300px;       /* ảnh nhỏ lại còn 250px */
+  max-width: 100%;    /* không vượt quá khung */
+  height: auto;       /* giữ tỉ lệ */
+  border-radius: 12px;
+  margin-top: -60px;
+  margin-left:auto;
+  display: block;
+}
